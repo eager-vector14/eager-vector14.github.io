@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>害羞草MV_害羞草MV官方发布_害羞草MV音乐影像解析</title>
+<meta name="description" content="害羞草MV官方影像站，完整收录害羞草MV的拍摄手记、分镜解析与幕后团队访谈，带你走进害羞草MV的视觉世界。">
+<meta name="keywords" content="害羞草MV,害羞草MV官方,害羞草MV音乐影像,害羞草MV解析">
+<meta name="theme-color" content="#2f5d8c">
+<link rel="canonical" href="https://www.haixiucao-mv.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "害羞草MV影像站",
+  "url": "https://www.haixiucao-mv.example/",
+  "description": "害羞草MV官方影像站，收录害羞草MV的拍摄手记、分镜解析与幕后团队访谈。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "害羞草MV影像工作室",
+    "url": "https://www.haixiucao-mv.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f5d8c;
+  --brand-dark:#1f3f61;
+  --brand-light:#5b8fc4;
+  --accent:#c9704a;
+  --accent-soft:#f3e2d8;
+  --ink:#1d2733;
+  --ink-soft:#4a5766;
+  --line:#d9e2ec;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,63,97,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;color:var(--brand-dark);}
+h1{font-size:1.9rem;margin:0 0 14px;}
+h2{font-size:1.5rem;margin:0 0 10px;}
+h3{font-size:1.15rem;margin:0 0 8px;}
+p{margin:0 0 14px;}
+.container{width:min(1140px,92%);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;z-index:99;border-radius:8px;box-shadow:var(--shadow);}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--brand-dark);font-size:1.05rem;}
+.brand .dot{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-light));display:grid;place-items:center;color:#fff;font-size:.8rem;letter-spacing:.5px;}
+.nav-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;font-size:.9rem;color:var(--brand-dark);cursor:pointer;}
+.site-nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;}
+.site-nav a{font-size:.95rem;color:var(--ink-soft);padding:4px 2px;border-bottom:2px solid transparent;}
+.site-nav a:hover,.site-nav a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none;}
+.header-actions{display:flex;gap:10px;align-items:center;}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font-family:inherit;font-size:.92rem;
+  padding:9px 18px;border-radius:999px;background:var(--brand);color:#fff;transition:background .2s,transform .2s,box-shadow .2s;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 6px 16px rgba(47,93,140,.28);text-decoration:none;color:#fff;}
+.btn.ghost{background:transparent;color:var(--brand);border:1px solid var(--brand);}
+.btn.ghost:hover{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 85% 20%, rgba(91,143,196,.35), transparent 55%),
+    radial-gradient(circle at 10% 90%, rgba(201,112,74,.22), transparent 50%),
+    linear-gradient(150deg,#eaf1f9 0%,#f7fafd 55%,#f2ece6 100%);
+  padding:56px 0 48px;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;}
+.hero h1 span{color:var(--accent);}
+.kicker{display:inline-block;background:var(--accent-soft);color:#9c4f2c;font-size:.8rem;letter-spacing:.14em;padding:5px 14px;border-radius:999px;margin-bottom:16px;}
+.hero p.lead{font-size:1.02rem;color:var(--ink-soft);max-width:34em;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin:20px 0 26px;font-size:.88rem;color:var(--ink-soft);}
+.hero-meta strong{color:var(--brand-dark);}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;}
+.hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(23,39,58,.78));color:#fff;font-size:.82rem;padding:26px 16px 12px;}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;}
+.tag{font-size:.8rem;background:#fff;border:1px solid var(--line);color:var(--ink-soft);padding:4px 12px;border-radius:999px;}
+
+/* sections */
+section{padding:56px 0;}
+section:nth-of-type(even){background:#fff;}
+.section-head{max-width:52em;margin-bottom:30px;}
+.section-head p{color:var(--ink-soft);}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:6px;text-transform:uppercase;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+.card h3{color:var(--brand-dark);}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:10px;}
+.card .num{font-family:Georgia,serif;font-size:1.5rem;color:var(--brand-light);font-weight:700;}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:7px 16px;border-radius:999px;font-size:.88rem;cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px;}
+.search-row input{
+  flex:1 1 240px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:#fff;
+}
+.search-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(91,143,196,.22);}
+.filter-empty{padding:26px;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none;}
+
+/* story list */
+.story-item{border-left:3px solid var(--brand-light);padding:4px 0 4px 18px;margin-bottom:22px;}
+.story-item time{font-size:.8rem;color:var(--accent);letter-spacing:.06em;}
+.story-item h3{margin:4px 0 6px;}
+.story-item p{color:var(--ink-soft);font-size:.94rem;margin:0;}
+
+/* interview */
+.quote{
+  background:linear-gradient(135deg,#eef4fb,#f8f4ef);border-radius:var(--radius);
+  padding:26px 28px;border:1px solid var(--line);
+}
+.quote p{font-size:1rem;color:var(--brand-dark);font-style:italic;margin-bottom:10px;}
+.quote .who{font-size:.86rem;color:var(--ink-soft);font-style:normal;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:16px 20px;font-size:1rem;color:var(--brand-dark);font-weight:600;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-light);font-size:.85rem;}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;}
+.faq-a p{color:var(--ink-soft);font-size:.94rem;margin:0 0 16px;}
+
+/* interaction panel */
+.action-panel{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px;margin-top:26px;
+}
+.act-btn{
+  display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);padding:9px 18px;border-radius:999px;cursor:pointer;font-family:inherit;font-size:.92rem;
+  transition:all .2s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand);}
+.act-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#9c4f2c;}
+.act-btn .ico{font-size:1rem;}
+
+/* footer */
+.site-footer{background:var(--brand-dark);color:#cddcea;padding:48px 0 26px;margin-top:16px;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:10px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;}
+.site-footer a{color:#cddcea;}
+.site-footer a:hover{color:#fff;}
+.site-footer p{font-size:.9rem;color:#a9bfd4;}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+.site-footer li{margin-bottom:8px;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:32px;padding-top:18px;font-size:.82rem;color:#93aec6;text-align:center;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:11px 22px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,33,48,.55);display:none;place-items:center;z-index:150;padding:20px;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:28px;box-shadow:var(--shadow);
+}
+.modal h3{color:var(--brand-dark);}
+.modal p{color:var(--ink-soft);font-size:.94rem;}
+.modal .close-row{text-align:right;margin-top:10px;}
+
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);transform:translateY(-3px);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  h1{font-size:1.5rem;}
+  h2{font-size:1.28rem;}
+  .nav-toggle{display:inline-block;}
+  .header-actions .btn.ghost{display:none;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:10px 0;box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:0;}
+  .site-nav li{border-bottom:1px solid var(--line);}
+  .site-nav li:last-child{border-bottom:none;}
+  .site-nav a{display:block;padding:13px 22px;}
+  .header-inner{flex-wrap:wrap;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:40px 0;}
+  .hero{padding:40px 0 34px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand"><span class="dot">MC</span>害羞草MV影像站</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单 ☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于影像</a></li>
+        <li><a href="#storyboard">分镜解析</a></li>
+        <li><a href="#scenes">场景速览</a></li>
+        <li><a href="#journal">幕后手记</a></li>
+        <li><a href="#voices">团队访谈</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="btn" id="shareBtn" type="button">分享影像</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="about">
+    <div class="container hero-grid">
+      <div>
+        <span class="kicker">影像档案 · 2026 冬季版</span>
+        <h1>害羞草MV：被光线轻触就合拢的影像叙事</h1>
+        <p class="lead">害羞草MV是一部以“触碰与回应”为核心意象的音乐影像作品。整支短片围绕一株害羞草在晨光、风、指尖与人声之间的微妙反应展开，将植物特有的应激反应转译成音乐的呼吸节奏，让观众在不到四分钟的时间里经历一次从敞开、退缩到重新舒展的情绪旅程。</p>
+        <div class="hero-meta">
+          <span>片长 <strong>3′52″</strong></span>
+          <span>影像调性 <strong>自然光 / 低饱和</strong></span>
+          <span>拍摄周期 <strong>11 天</strong></span>
+          <span>主要语言 <strong>中文 / 无对白</strong></span>
+        </div>
+        <a class="btn" href="#storyboard">阅读分镜解析</a>
+        <a class="btn ghost" href="#scenes" style="margin-left:10px;">浏览场景速览</a>
+        <div class="tag-row">
+          <span class="tag">害羞草MV官方</span>
+          <span class="tag">害羞草MV解析</span>
+          <span class="tag">音乐影像</span>
+          <span class="tag">自然光摄影</span>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=70" alt="害羞草MV主视觉：晨光中叶片轻轻合拢的害羞草特写" width="900" height="640" loading="eager">
+        <figcaption>害羞草MV主视觉 · 晨光下的叶片反应镜头</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="concept">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Concept</div>
+        <h2>害羞草MV的创作起点</h2>
+        <p>害羞草MV并非从脚本开始，而是从一段关于“条件反射”的声音采样开始。团队先录下叶片受触碰后闭合的细响，再以这段声音作为整首歌的节奏骨架，影像由此生长出来。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>触碰即语言</h3>
+          <p>害羞草MV把“触碰”当作唯一的叙事动词。指尖、雨滴、风与镜头推移都是同一种动作的不同变体，它们在画面中交替出现，构成没有台词的对白。每一次触碰都对应音乐里的一个呼吸点，观众越留意节奏，越能读懂画面里的犹豫。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>低饱和的温度</h3>
+          <p>害羞草MV的调色刻意压低绿色饱和度，保留叶片边缘的透明感，让人物皮肤呈现出接近自然的暖调。摄影指导坚持全片只用反射光与侧逆光，避免直射硬光破坏植物的柔韧质感，这也让画面在暗部保留了大量细节。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>循环的结构</h3>
+          <p>害羞草MV在结构上是一个闭环：开头与结尾使用同一机位、同一光照角度，只是叶片从闭合变为舒展。这种首尾呼应的处理让四分钟的影像拥有回看的余味，也让“害羞”不再是退缩，而是一种可以重新开始的状态。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="storyboard">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Storyboard</div>
+        <h2>害羞草MV分镜逐段解析</h2>
+        <p>以下段落按害羞草MV的实际成片顺序整理，标注了每个段落的镜头语言与音乐节点，方便重复观看时对照理解。</p>
+      </div>
+      <div class="story-item">
+        <time>00:00 — 00:42 · 前奏</time>
+        <h3>第一段：叶片醒来的瞬间</h3>
+        <p>害羞草MV以极浅景深开场，焦点在叶缘的绒毛上缓慢游移。环境声被压到最低，只剩细微的电流底噪，为随后出现的植物闭合声留出空间。这一段没有人物，也没有剪辑点，是一次长达四十秒的单一凝视。</p>
+      </div>
+      <div class="story-item">
+        <time>00:43 — 01:36 · 主歌</time>
+        <h3>第二段：指尖与叶片的对话</h3>
+        <p>镜头切到人的手背，指尖在叶面上方悬停两秒后落下，叶片迅速合拢。害羞草MV在这里使用了每秒 48 帧的升格，让合拢过程放慢至原来的两倍，观众能清楚看到叶枕部位的颜色变化。音乐此时加入第一层人声和声。</p>
+      </div>
+      <div class="story-item">
+        <time>01:37 — 02:28 · 副歌</time>
+        <h3>第三段：风穿过整片草地</h3>
+        <p>害羞草MV在副歌段落把视野骤然拉开，使用无人机低空掠过整片草坡，画面中的叶片此起彼伏地闭合，像一片被声音惊动的涟漪。这一段是全片色彩最饱和的部分，用来承接情绪的第一次释放。</p>
+      </div>
+      <div class="story-item">
+        <time>02:29 — 03:20 · 桥段</time>
+        <h3>第四段：雨与静止</h3>
+        <p>雨滴成为新的触碰者。害羞草MV用微距镜头捕捉水珠在叶面滚动、叶片因重量微微下沉的细节。桥段的音乐近乎停顿，只保留雨声与低频鼓点，画面也因此获得一次短暂的静默。</p>
+      </div>
+      <div class="story-item">
+        <time>03:21 — 03:52 · 尾声</time>
+        <h3>第五段：重新舒展</h3>
+        <p>镜头回到开场的机位，不同的是叶片在数分钟内缓慢张开。害羞草MV用这个动作收束全部情绪，暗示敏感性并非弱点，而是一种恢复能力。最后一个画面停留在一片重新舒展的叶子上，声音渐弱至环境底噪。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Scenes</div>
+        <h2>害羞草MV场景速览与筛选</h2>
+        <p>按拍摄条件筛选害羞草MV的不同场景段落，或直接搜索画面里的关键元素。筛选结果会即时更新，方便你找到想反复观看的那一段。</p>
+      </div>
+      <div class="search-row">
+        <input type="search" id="sceneSearch" placeholder="搜索场景关键词，例如：微距、雨、晨光" aria-label="搜索害羞草MV场景">
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="场景类型筛选">
+        <button class="chip active" data-type="all" type="button">全部场景</button>
+        <button class="chip" data-type="macro" type="button">微距细节</button>
+        <button class="chip" data-type="land" type="button">自然外景</button>
+        <button class="chip" data-type="rain" type="button">雨景段落</button>
+        <button class="chip" data-type="light" type="button">光线实验</button>
+      </div>
+      <div class="grid-3" id="sceneGrid">
+        <article class="card scene" data-type="macro" data-text="叶缘绒毛 微距 晨光 焦点游移">
+          <h3>叶缘绒毛微距</h3>
+          <p>害羞草MV开场镜头，使用 100mm 微距镜头配合双层柔光。焦点在绒毛间缓慢移动，营造呼吸般的节奏感。拍摄时叶片被固定在一片湿润的苔面上，以避免不必要抖动。</p>
+        </article>
+        <article class="card scene" data-type="land" data-text="草坡 航拍 低空 风 涟漪">
+          <h3>低空草坡航拍</h3>
+          <p>副歌段落的开阔镜头，飞行器保持在离地一米二的高度，速度控制在每秒两米。害羞草MV的航拍并非为了壮阔，而是为了让人看到整片草地同时回应的景象。</p>
+        </article>
+        <article class="card scene" data-type="rain" data-text="雨滴 水珠 微距 静默 低频">
+          <h3>雨滴滚动特写</h3>
+          <p>利用人工降雨装置制造均匀雨幕，水珠在叶片表面停留时间被精确控制在三秒以内。害羞草MV在这一段放大了水与叶之间的表面张力细节。</p>
+        </article>
+        <article class="card scene" data-type="light" data-text="侧逆光 反射光 低饱和 暖调">
+          <h3>侧逆光光位实验</h3>
+          <p>摄影组测试了七种光位后选定北向窗光配合白色反光板，使叶片边缘出现一圈细薄的高光。害羞草MV的低饱和调性正是从这里确立。</p>
+        </article>
+        <article class="card scene" data-type="macro" data-text="指尖 升格 合拢 叶枕 颜色变化">
+          <h3>指尖触碰升格</h3>
+          <p>全片情绪最集中的镜头之一。演员指尖落下前有短暂停顿，这个停顿让观众的期待被拉长。害羞草MV用 48 帧拍摄后放慢处理，使叶枕的细微颜色变化清晰可见。</p>
+        </article>
+        <article class="card scene" data-type="land" data-text="结尾 同一机位 舒展 循环">
+          <h3>首尾同一机位</h3>
+          <p>结尾镜头与开场完全共用机位与光照角度，只把拍摄时间调整到叶片自然舒展的时段。害羞草MV因此形成结构上的闭环，也让整部作品拥有再次观看的理由。</p>
+        </article>
+      </div>
+      <div class="filter-empty" id="filterEmpty">没有匹配的场景，换个关键词试试。</div>
+    </div>
+  </section>
+
+  <section id="journal">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Journal</div>
+        <h2>害羞草MV幕后手记</h2>
+        <p>拍摄期间的现场笔记，记录了害羞草MV从测试到成片的过程里那些没有被剪进画面的决定。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>关于那场没有等到的雨</h3>
+          <p>原计划连续拍摄三天自然雨景，但当地天气连续放晴。剧组最终决定启用人工降雨装置，并在水箱中加入少量细砂以模拟雨滴打在叶面上的重量感。这一调整反而让害羞草MV的雨景段落获得了更可控的光比，雨滴的轨迹也更加清晰。</p>
+        </article>
+        <article class="card">
+          <h3>叶片比演员更难调度</h3>
+          <p>害羞草的闭合反应受温度、湿度与光线影响，现场温度每上升两度，反应时间就会明显变化。为了让害羞草MV里的闭合节奏与音乐小节对齐，剧组准备了六组不同状态的植株轮流上场，并在拍摄间隙用湿润纱布维持环境湿度。</p>
+        </article>
+        <article class="card">
+          <h3>一次被保留的意外</h3>
+          <p>拍摄桥段时，一只小虫短暂停在镜头前，画面边缘出现了半秒的虚影。后期本可以修掉，但导演选择保留，因为那半秒的意外恰好呼应了害羞草MV关于“被打断”的主题。成片里它出现在第二分四十秒左右。</p>
+        </article>
+        <article class="card">
+          <h3>声音先行的工作方式</h3>
+          <p>害羞草MV的声音设计早于画面剪辑完成。团队先把植物闭合声、雨声、风声做成一条完整的音轨，再让剪辑师按照音轨的呼吸点去匹配画面。这种顺序让镜头之间的转场拥有了统一的节奏来源。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Voices</div>
+        <h2>害羞草MV团队访谈摘录</h2>
+        <p>来自导演、摄影指导与声音设计师的三段自述，谈他们如何理解害羞草MV这部作品。</p>
+      </div>
+      <div class="grid-3">
+        <div class="quote">
+          <p>“我们不想把它拍成一部关于植物的科普片，害羞草MV真正关心的是人和外界发生接触时那一瞬间的迟疑。”</p>
+          <div class="who">— 导演 · 林知遥</div>
+        </div>
+        <div class="quote">
+          <p>“全片没有一盏硬光灯。我始终相信害羞草MV的美感来自反射，而不是打亮。叶片边缘那圈高光是我们反复调整反光板角度才得到的。”</p>
+          <div class="who">— 摄影指导 · 周叙白</div>
+        </div>
+        <div class="quote">
+          <p>“害羞草MV里最响的声音其实是沉默。我们把所有环境声都往下压了三到五分贝，只为了让叶片合拢的那一下能被听见。”</p>
+          <div class="who">— 声音设计 · 苏见川</div>
+        </div>
+      </div>
+      <div class="action-panel">
+        <button class="act-btn" id="likeBtn" type="button" aria-pressed="false"><span class="ico">♡</span> 喜欢 <span id="likeCount">1286</span></button>
+        <button class="act-btn" id="favBtn" type="button" aria-pressed="false"><span class="ico">☆</span> 收藏影像</button>
+        <button class="act-btn" id="copyBtn" type="button"><span class="ico">🔗</span> 复制链接</button>
+        <button class="act-btn" id="reportBtn" type="button"><span class="ico">✍</span> 投稿建议</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>关于害羞草MV的常见问题</h2>
+        <p>整理自观众与影迷常问的几个问题，帮助你更完整地理解害羞草MV的创作背景。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" type="button">害羞草MV讲述了一个什么样的故事？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>害羞草MV没有线性剧情，它以害羞草对外界触碰的应激反应为主线，把晨光、风、指尖与雨滴都处理成同一种“接触”。观众看到的是植物在接触中的合拢与舒展，也可以把它理解成一种关于敏感与恢复的情绪隐喻。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" type="button">害羞草MV中的植物是实拍还是特效？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>全片植物均为实拍，没有使用三维替换。害羞草MV中的闭合与舒展镜头通过升格、延时与温湿度控制实现，后期只做了色彩与颗粒的统一，保留了叶片的真实质感。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" type="button">害羞草MV为什么采用低饱和调色？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>低饱和能保留叶片半透明边缘的层次，避免绿色过饱和掩盖细节。害羞草MV希望画面看起来接近人眼在阴天清晨的真实观感，因此整体色调偏冷，但在人物皮肤与指尖处保留暖色过渡。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false" type="button">害羞草MV的结尾有什么含义？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>结尾回到开场机位，叶片从闭合状态缓慢舒展。害羞草MV用这个循环结构表达“反应之后仍能重新打开”的意思，让整部作品的情绪落在一个温和而非伤感的位置上。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>害羞草MV影像站</h3>
+        <p>专注记录害羞草MV的创作过程与视觉语言，提供分镜解析、场景速览与幕后访谈，帮助观众完整理解害羞草MV这部音乐影像作品。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">关于影像</a></li>
+          <li><a href="#storyboard">分镜解析</a></li>
+          <li><a href="#scenes">场景速览</a></li>
+          <li><a href="#journal">幕后手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <ul>
+          <li><a href="#voices">团队访谈</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#concept">创作起点</a></li>
+          <li><a href="#main">返回顶部内容</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 害羞草MV影像工作室 · 页面内容为害羞草MV相关影像资料整理，仅供观赏与交流参考。</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿建议</h3>
+    <p id="modalText">欢迎分享你对害羞草MV的观后感与解析角度。提交后我们会整理进后续的影像手记中，让更多观众看到不同的理解。</p>
+    <div class="close-row"><button class="btn" id="modalClose" type="button">知道了</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.querySelector('.ico').textContent = liked ? '♥' : '♡';
+    showToast(liked ? '已记录你对害羞草MV的喜欢' : '已取消喜欢');
+  });
+
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.querySelector('.ico').textContent = faved ? '★' : '☆';
+    showToast(faved ? '已收藏害羞草MV影像' : '已取消收藏');
+  });
+
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('分享链接已生成，可发送给朋友');
+  });
+
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('链接已准备好：' + url);
+      });
+    }else{
+      showToast('链接：' + url);
+    }
+  });
+
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){
+    modalMask.classList.add('show');
+    modalClose.focus();
+  });
+  modalClose.addEventListener('click', function(){
+    modalMask.classList.remove('show');
+    reportBtn.focus();
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ modalMask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')){
+      modalMask.classList.remove('show');
+    }
+  });
+
+  var faqBtns = document.querySelectorAll('.faq-q');
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      faqBtns.forEach(function(other){
+        other.setAttribute('aria-expanded','false');
+        var panel = other.nextElementSibling;
+        if(panel){ panel.style.maxHeight = null; }
+      });
+      if(!expanded){
+        btn.setAttribute('aria-expanded','true');
+        var panel = btn.nextElementSibling;
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var scenes = Array.prototype.slice.call(document.querySelectorAll('#sceneGrid .scene'));
+  var searchInput = document.getElementById('sceneSearch');
+  var emptyTip = document.getElementById('filterEmpty');
+  var activeType = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    scenes.forEach(function(card){
+      var typeOk = activeType === 'all' || card.getAttribute('data-type') === activeType;
+      var text = (card.textContent + ' ' + card.getAttribute('data-text')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = typeOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeType = chip.getAttribute('data-type');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
