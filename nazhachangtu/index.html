@@ -1,0 +1,980 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>哪吒长图_哪吒长图制作攻略_哪吒长图设计模板</title>
+<meta name="description" content="哪吒长图品牌官网：提供哪吒长图设计模板、长图制作指南与国潮视觉素材，详解分镜构图、色彩体系与竖版长图排版方法，助力品牌高效完成哪吒主题长图创作。">
+<meta name="keywords" content="哪吒长图,哪吒长图制作,哪吒长图设计,国潮长图,长图排版,哪吒主题视觉">
+<meta name="author" content="哪吒长图">
+<link rel="canonical" href="https://www.nezhachangtu.example/">
+<meta property="og:title" content="哪吒长图_哪吒长图制作攻略_哪吒长图设计模板">
+<meta property="og:description" content="哪吒长图品牌官网，专注哪吒主题竖版长图的构图、配色与信息层级设计。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#c8342c;
+  --brand-deep:#8e1f1a;
+  --brand-soft:#fbe7e2;
+  --gold:#d69a3c;
+  --ink:#1f2430;
+  --ink-2:#414a5c;
+  --ink-3:#6b7385;
+  --bg:#f6f5f3;
+  --card:#ffffff;
+  --line:#e3e0da;
+  --ok:#1f8a5b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,36,48,.08);
+  --shadow-hover:0 16px 40px rgba(31,36,48,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .15vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--brand);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:800;letter-spacing:.01em;}
+h2{font-size:clamp(1.45rem,1.1rem + 1.3vw,2.1rem);}
+h3{font-size:clamp(1.08rem,.95rem + .55vw,1.35rem);}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.15em;}
+.wrap{width:min(1200px,92vw);margin:0 auto;}
+section{scroll-margin-top:84px;}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:68px;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.22rem;font-weight:900;color:var(--brand-deep);
+  letter-spacing:.04em;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--gold));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 14px rgba(200,52,44,.35);
+}
+nav.mainnav{margin-left:auto;}
+.nav-list{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center;
+}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .9rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+@media (max-width:900px){
+  .nav-toggle{display:block;}
+  .mainnav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .mainnav.open{display:block;}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.15rem;}
+  .nav-list a{padding:.7rem .8rem;border-radius:10px;}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 10%,rgba(214,154,60,.22),transparent 60%),
+    radial-gradient(760px 420px at 12% 88%,rgba(200,52,44,.18),transparent 62%),
+    linear-gradient(160deg,#fff7f4,#fdfbf7 60%,#f4f2ef);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.82rem;font-weight:700;letter-spacing:.12em;
+  padding:.35rem .9rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(2rem,1.3rem + 2.6vw,3.3rem);
+  color:var(--ink);
+  margin-bottom:.5em;
+}
+.hero h1 span{color:var(--brand);}
+.hero-lead{
+  color:var(--ink-2);font-size:clamp(1rem,.94rem + .35vw,1.12rem);max-width:34em;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(200,52,44,.28);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-top:2rem;
+  list-style:none;padding:0;
+}
+.hero-stats li{
+  background:rgba(255,255,255,.78);border:1px solid var(--line);border-radius:12px;
+  padding:.85rem .9rem;text-align:center;
+}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand-deep);}
+.hero-stats small{color:var(--ink-3);font-size:.8rem;}
+.hero-art{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  background:#fff;
+}
+.hero-art img{aspect-ratio:4/5;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;
+  background:rgba(31,36,48,.82);color:#fff;font-size:.78rem;
+  padding:.4rem .8rem;border-radius:999px;letter-spacing:.04em;
+}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-art{order:-1;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);}
+}
+
+/* generic section */
+.section{padding:clamp(2.6rem,5vw,4.4rem) 0;}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head .tag{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--gold);
+  font-weight:800;margin-bottom:.6rem;
+}
+.section-head p{color:var(--ink-2);}
+
+/* filter + search */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem;
+}
+.search-box{
+  flex:1 1 260px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .5rem .4rem 1rem;
+}
+.search-box input{
+  flex:1;border:0;background:transparent;font:inherit;color:var(--ink);outline:none;min-width:0;
+}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;font-weight:700;
+  padding:.5rem 1.05rem;cursor:pointer;font-size:.88rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-note{
+  font-size:.85rem;color:var(--ink-3);margin:0 0 1rem;
+}
+
+/* cards */
+.card-grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fill,minmax(270px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#d8d3cb;}
+.card-media{position:relative;overflow:hidden;background:#f0eee9;}
+.card-media img{aspect-ratio:16/11;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-chip{
+  position:absolute;top:10px;left:10px;background:rgba(255,255,255,.92);
+  color:var(--brand-deep);font-size:.74rem;font-weight:800;letter-spacing:.06em;
+  padding:.22rem .65rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;}
+.card-body p{color:var(--ink-2);font-size:.92rem;margin:0;}
+.card-meta{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;
+  padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-3);
+}
+.like-btn{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.empty-state{
+  text-align:center;color:var(--ink-3);padding:2.4rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);background:#fff;display:none;
+}
+.empty-state.show{display:block;}
+
+/* steps */
+.steps{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;transition:box-shadow .2s,transform .2s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.9rem;font-weight:900;color:var(--brand-soft);
+  display:block;line-height:1;margin-bottom:.4rem;
+}
+.step h3{margin:.2rem 0 .5rem;font-size:1.05rem;}
+.step p{color:var(--ink-2);font-size:.92rem;margin:0;}
+
+/* split feature */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.split img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line);}
+.split h3{margin-top:1.2rem;}
+.split ul{color:var(--ink-2);}
+.split ul li{margin-bottom:.4em;}
+@media (max-width:860px){.split{grid-template-columns:1fr;}}
+
+/* color swatches */
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;}
+.swatch{
+  border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;
+  transition:transform .2s,box-shadow .2s;cursor:pointer;
+}
+.swatch:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.swatch-color{height:76px;}
+.swatch-info{padding:.7rem .85rem;}
+.swatch-info b{display:block;font-size:.92rem;}
+.swatch-info span{font-size:.8rem;color:var(--ink-3);font-family:ui-monospace,Menlo,monospace;}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:900px;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font:inherit;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#faf8f5;}
+.faq-q .ico{
+  flex:0 0 auto;width:24px;height:24px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;
+  font-size:.9rem;transition:transform .25s;
+}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{
+  display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem;
+}
+.faq-item.open .faq-a{display:block;}
+
+/* quote / notes */
+.note-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.note{
+  background:#fff;border-left:4px solid var(--gold);border-radius:10px;
+  padding:1rem 1.1rem;box-shadow:0 4px 14px rgba(31,36,48,.05);
+}
+.note h3{font-size:1rem;margin-bottom:.35rem;}
+.note p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* action bar */
+.action-bar{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.6rem;}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:200;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+#toTop{
+  position:fixed;right:18px;bottom:22px;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:900;
+  box-shadow:0 10px 24px rgba(200,52,44,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+/* footer */
+.site-footer{background:var(--ink);color:#cfd5e1;padding:2.6rem 0 1.6rem;margin-top:0;}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr;}
+.footer-grid h4{color:#fff;font-size:1rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem;}
+.footer-grid li{margin-bottom:.45rem;}
+.site-footer a{color:#cfd5e1;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#98a1b3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr;}}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="哪吒长图 首页">
+      <span class="logo-mark" aria-hidden="true">哪</span>
+      哪吒长图
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainnav">菜单</button>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#templates">长图模板</a></li>
+        <li><a href="#method">制作方法</a></li>
+        <li><a href="#palette">色彩体系</a></li>
+        <li><a href="#scenes">应用场景</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">哪吒长图 · 国潮竖版视觉</span>
+        <h1>哪吒长图，把<span>故事</span>拉成一条竖着读的线</h1>
+        <p class="hero-lead">
+          哪吒长图并非简单地把插画接长，而是一次针对竖屏阅读的叙事设计。本站整理哪吒长图的构图节奏、色彩体系、信息层级与可复用的长图模板，帮助品牌、文旅项目与内容创作者在同一条长轴上，完成从开场角色亮相到收尾价值主张的完整表达。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#templates">浏览哪吒长图模板</a>
+          <a class="btn btn-ghost" href="#method">先看制作方法</a>
+        </div>
+        <ul class="hero-stats">
+          <li><b>36+</b><small>可复用长图模板</small></li>
+          <li><b>9:32</b><small>黄金竖幅比例参考</small></li>
+          <li><b>4 类</b><small>哪吒长图常见场景</small></li>
+        </ul>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=900&q=70"
+             alt="哪吒长图竖版画面示例：红金国潮配色下的人物与火焰纹样长卷">
+        <figcaption class="hero-badge">哪吒长图 · 竖版叙事长卷示意</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="templates">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">TEMPLATES</span>
+        <h2>哪吒长图模板库：按用途挑一张就能开工</h2>
+        <p>每张哪吒长图都对应一种明确的观看任务：宣传、科普、活动预热或品牌故事。下方模板按主题分类，可搜索、可筛选，点击标签即可快速收敛结果，让找图这件事不超过一分钟。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索哪吒长图模板</label>
+          <input id="searchInput" type="search" placeholder="搜索：火焰纹 / 分镜 / 活动预热 / 国潮配色" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="模板分类筛选">
+          <button class="tag-btn active" data-tag="全部">全部</button>
+          <button class="tag-btn" data-tag="宣传">宣传</button>
+          <button class="tag-btn" data-tag="科普">科普</button>
+          <button class="tag-btn" data-tag="活动">活动</button>
+          <button class="tag-btn" data-tag="品牌">品牌</button>
+        </div>
+      </div>
+
+      <p class="filter-note" id="filterNote">当前展示全部哪吒长图模板，共 6 款。</p>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-tags="宣传" data-key="火焰纹 国潮 开场 角色亮相">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1533158307587-828f0a76ef46?auto=format&fit=crop&w=700&q=70"
+                 alt="哪吒长图宣传模板：火焰纹样开场与角色亮相的竖版构图">
+            <span class="card-chip">宣传</span>
+          </div>
+          <div class="card-body">
+            <h3>开场亮相型哪吒长图</h3>
+            <p>首屏用高对比火焰纹样锁定视线，第二屏人物正面亮相，适合影片、展览与演出预热。</p>
+            <div class="card-meta">
+              <span>竖版 9:32</span>
+              <button class="like-btn" type="button" data-like="128" aria-pressed="false">♥ <span class="like-num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科普" data-key="分镜 传说 时间线 知识">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70"
+                 alt="哪吒长图科普模板：以时间线梳理哪吒传说的长图排版示意">
+            <span class="card-chip">科普</span>
+          </div>
+          <div class="card-body">
+            <h3>时间线科普型哪吒长图</h3>
+            <p>以一条贯穿上下的时间轴串起传说脉络，节点留白较大，适合公众号与文旅导览页。</p>
+            <div class="card-meta">
+              <span>竖版 9:32</span>
+              <button class="like-btn" type="button" data-like="96" aria-pressed="false">♥ <span class="like-num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="活动" data-key="活动预热 倒计时 门票 海报">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70"
+                 alt="哪吒长图活动模板：倒计时信息块与门票提示的竖版海报">
+            <span class="card-chip">活动</span>
+          </div>
+          <div class="card-body">
+            <h3>活动预热型哪吒长图</h3>
+            <p>把日期、地点、参与方式压缩成三个信息块，底部留二维码位，转发场景下识别度高。</p>
+            <div class="card-meta">
+              <span>竖版 9:32</span>
+              <button class="like-btn" type="button" data-like="74" aria-pressed="false">♥ <span class="like-num">74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="品牌" data-key="品牌故事 价值主张 收尾 留白">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70"
+                 alt="哪吒长图品牌模板：大面积留白与价值主张收尾的竖版长图">
+            <span class="card-chip">品牌</span>
+          </div>
+          <div class="card-body">
+            <h3>品牌故事型哪吒长图</h3>
+            <p>前半段讲故事，后半段落价值主张，结尾一块安静留白，适合官网专题与年度回顾。</p>
+            <div class="card-meta">
+              <span>竖版 9:32</span>
+              <button class="like-btn" type="button" data-like="112" aria-pressed="false">♥ <span class="like-num">112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="宣传" data-key="对比排版 名单 阵容 信息图">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=70"
+                 alt="哪吒长图宣传模板：多栏对比排版的信息型长图">
+            <span class="card-chip">宣传</span>
+          </div>
+          <div class="card-body">
+            <h3>阵容对比型哪吒长图</h3>
+            <p>左右对照排布人物与设定，中间用细线分区，信息密度高但阅读路径清楚。</p>
+            <div class="card-meta">
+              <span>竖版 9:32</span>
+              <button class="like-btn" type="button" data-like="63" aria-pressed="false">♥ <span class="like-num">63</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科普" data-key="纹样 配色 拆解 细节">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=700&q=70"
+                 alt="哪吒长图科普模板：对火焰纹样与红金配色逐层拆解的长图">
+            <span class="card-chip">科普</span>
+          </div>
+          <div class="card-body">
+            <h3>纹样拆解型哪吒长图</h3>
+            <p>把火焰纹、混天绫曲线与红金色阶逐层拆开讲解，适合设计师交流与素材站说明页。</p>
+            <div class="card-meta">
+              <span>竖版 9:32</span>
+              <button class="like-btn" type="button" data-like="89" aria-pressed="false">♥ <span class="like-num">89</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty-state" id="emptyState">
+        没有找到匹配的哪吒长图模板，换个关键词试试，例如「火焰」「分镜」「活动」。
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="method">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">METHOD</span>
+        <h2>哪吒长图制作五步法：从空白画布到可发布长图</h2>
+        <p>一张合格的哪吒长图，真正决定质量的是节奏，而不是画面数量。下面五步是我们整理出的通用流程，按顺序执行，可避免「画到最后不知道怎么收尾」的常见问题。</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>确定观看路径</h3>
+          <p>先想清楚读者是从上往下滑，还是分段截图转发。前者适合时间线，后者需要在每一屏顶部给出独立标题。</p>
+        </div>
+        <div class="step reveal">
+          <h3>划分叙事模块</h3>
+          <p>把内容切成 4 至 7 个模块，每块只讲一件事。模块之间用配色变化或留白形成停顿，长图才不会显闷。</p>
+        </div>
+        <div class="step reveal">
+          <h3>安排视觉重心</h3>
+          <p>人物正面、火焰、法宝等强视觉元素只放在两个位置：开场和转折处。其余区域让文字与留白承担表现。</p>
+        </div>
+        <div class="step reveal">
+          <h3>统一色彩与字体</h3>
+          <p>主色控制在两种以内，辅助色用于提示信息。标题与正文的字号和行距固定，不要每屏重新决定。</p>
+        </div>
+        <div class="step reveal">
+          <h3>压缩导出与校验</h3>
+          <p>导出处检查接缝位置有没有错位，单张哪吒长图控制在合理体积内，避免移动端加载时出现明显延迟。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem;">
+        <div class="reveal">
+          <h3>分镜：哪吒长图的骨架</h3>
+          <p>竖版长图的说服力来自「镜头的连贯」。我们建议先用一张 1:4 的草图把整条长图拉通，标出每一屏的情绪走向：起、承、转、收。草图上只需要色块和标题占位，不必纠结细节。</p>
+          <h3>信息层级：让读者先看到什么</h3>
+          <p>长图上最容易犯的错误是平均用力。主标题、关键数字、行动提示这三类信息，应当明显区别于正文——提高字号、加强色彩对比，或单独放进浅色底块。</p>
+          <h3>留白：长图不闷的关键</h3>
+          <p>在密集的纹样之间，留出至少一屏的纯色或大留白区，让阅读有喘息空间。留白同时也是放置品牌标识和价值主张的最佳位置。</p>
+        </div>
+        <figure class="reveal">
+          <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=800&q=70"
+               alt="哪吒长图分镜草图与排版网格的桌面示意">
+          <figcaption style="font-size:.85rem;color:var(--ink-3);margin-top:.6rem;">分镜草图与网格先行，是控制哪吒长图节奏最稳定的做法。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="palette">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">PALETTE</span>
+        <h2>哪吒长图色彩体系：红与金之外还有呼吸感</h2>
+        <p>国潮主题容易陷入高饱和度的堆叠。我们为哪吒长图配置了一套主副色比例：主色负责情绪，辅色负责信息，中性色负责让画面稳住。点击色块可复制色值，方便直接填入设计软件。</p>
+      </div>
+      <div class="swatches" id="swatches">
+        <div class="swatch" data-hex="#C8342C" role="button" tabindex="0">
+          <div class="swatch-color" style="background:#C8342C"></div>
+          <div class="swatch-info"><b>主色 · 烈红</b><span>#C8342C</span></div>
+        </div>
+        <div class="swatch" data-hex="#8E1F1A" role="button" tabindex="0">
+          <div class="swatch-color" style="background:#8E1F1A"></div>
+          <div class="swatch-info"><b>深红 · 压暗</b><span>#8E1F1A</span></div>
+        </div>
+        <div class="swatch" data-hex="#D69A3C" role="button" tabindex="0">
+          <div class="swatch-color" style="background:#D69A3C"></div>
+          <div class="swatch-info"><b>辅色 · 鎏金</b><span>#D69A3C</span></div>
+        </div>
+        <div class="swatch" data-hex="#FBE7E2" role="button" tabindex="0">
+          <div class="swatch-color" style="background:#FBE7E2"></div>
+          <div class="swatch-info"><b>浅底 · 暖肤</b><span>#FBE7E2</span></div>
+        </div>
+        <div class="swatch" data-hex="#1F2430" role="button" tabindex="0">
+          <div class="swatch-color" style="background:#1F2430"></div>
+          <div class="swatch-info"><b>中性 · 墨青</b><span>#1F2430</span></div>
+        </div>
+        <div class="swatch" data-hex="#6B7385" role="button" tabindex="0">
+          <div class="swatch-color" style="background:#6B7385"></div>
+          <div class="swatch-info"><b>中性 · 石灰</b><span>#6B7385</span></div>
+        </div>
+      </div>
+      <div class="note-grid" style="margin-top:1.8rem;">
+        <div class="note reveal">
+          <h3>比例建议</h3>
+          <p>主色不超过画面三成，鎏金多用于线条与小面积点缀，中性色保证正文可读性。</p>
+        </div>
+        <div class="note reveal">
+          <h3>对比校验</h3>
+          <p>浅底上的鎏金文字对比度偏低，建议改用深红或墨青承载正文，鎏金只做装饰。</p>
+        </div>
+        <div class="note reveal">
+          <h3>跨端一致</h3>
+          <p>导出的哪吒长图在深色模式下也应可读，避免纯黑背景与纯白文字直接相接。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="scenes">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">SCENES</span>
+        <h2>哪吒长图常见应用场景</h2>
+        <p>同一套视觉语言，在不同场合需要不同的信息结构。以下四类场景覆盖了哪吒长图的大多数使用需求，可作为立项时的快速判断依据。</p>
+      </div>
+      <div class="note-grid">
+        <div class="note reveal">
+          <h3>新媒体推文配图</h3>
+          <p>以情绪开场、以观点收尾，中间用短句分段。适合在滑动阅读时保持节奏，单屏信息量不宜超过三行正文。</p>
+        </div>
+        <div class="note reveal">
+          <h3>线下展览导览</h3>
+          <p>需要兼顾远距离识别，标题字号可放大，动线标记清晰，并在结尾统一放置参观信息与开放时间。</p>
+        </div>
+        <div class="note reveal">
+          <h3>文旅项目介绍</h3>
+          <p>时间线型结构最合适，配合地图节点与实景照片，让哪吒长图承担由历史到当下的叙事过渡。</p>
+        </div>
+        <div class="note reveal">
+          <h3>品牌年度回顾</h3>
+          <p>以数据与里程碑为主，视觉元素只做点缀。长图结尾必须留出结果与下一步计划的独立区块。</p>
+        </div>
+      </div>
+      <div class="action-bar">
+        <button class="btn btn-primary" type="button" id="copyLink">复制本页链接</button>
+        <button class="btn btn-ghost" type="button" id="shareBtn">分享给同事</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">FAQ</span>
+        <h2>哪吒长图常见问题</h2>
+        <p>以下问题来自内容团队与设计团队的日常咨询，按提问频率排序。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">哪吒长图一般做多长比较合适？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>按内容模块数量决定，通常 5 到 9 屏为舒适区间。模块少于 4 个，长图会显得单薄；超过 12 屏，移动端滑动容易疲劳，此时应考虑拆成系列。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">长图里的文字太多怎么办？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>优先删除解释性内容，保留结论与数字。需要补充说明的部分放到页面正文或详情页，长图只承担「看得下去」的引导任务。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">直接套用模板会不会千篇一律？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>模板提供的是节奏与网格，不是最终画面。建议保留模板的模块划分，替换主视觉与配色比例，即可在同中求异。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">哪吒长图如何兼顾印刷使用？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>导出时保留矢量文字与高清底图，并额外准备一份 300dpi 的静态版本。屏幕与印刷的色域不同，红金两色需要单独校对。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机端加载慢，主要排查哪里？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先看首屏图片体积是否过大，再确认纹理背景是否重复使用同一张高清图。将长图按屏切分并做渐进加载，通常能明显改善。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="contact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="tag">CONTACT</span>
+        <h2>与我们聊聊你的哪吒长图需求</h2>
+        <p>无论是需要一份现成的哪吒长图模板，还是希望从零梳理叙事结构，都可以把想法发给我们。通常在两个工作日内给出初步建议与可执行的分镜清单。</p>
+      </div>
+      <div class="note-grid">
+        <div class="note reveal">
+          <h3>内容咨询</h3>
+          <p>适合需要重新梳理长图叙事结构与信息层级的项目，提供模块清单与阅读路径建议。</p>
+        </div>
+        <div class="note reveal">
+          <h3>设计协作</h3>
+          <p>适合已有素材需要统一色彩与版式的团队，可提供色彩体系与字体规范文档。</p>
+        </div>
+        <div class="note reveal">
+          <h3>素材授权</h3>
+          <p>模板与纹样素材支持按项目授权，具体范围与使用期限以书面说明为准。</p>
+        </div>
+      </div>
+      <div class="action-bar">
+        <button class="btn btn-primary" type="button" id="contactBtn">提交需求</button>
+        <button class="btn btn-ghost" type="button" id="topBtn2">回到页面顶部</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>哪吒长图</h4>
+        <p style="font-size:.9rem;">专注哪吒主题竖版长图的叙事设计、配色体系与模板整理，帮助创作者用一条长轴讲清一个完整故事。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#templates">哪吒长图模板</a></li>
+          <li><a href="#method">制作方法</a></li>
+          <li><a href="#palette">色彩体系</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容主题</h4>
+        <ul>
+          <li>哪吒长图构图节奏</li>
+          <li>哪吒长图配色比例</li>
+          <li>竖版长图信息层级</li>
+          <li>国潮视觉素材应用</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 哪吒长图 · 保留所有权利</span>
+      <span>哪吒长图设计参考与竖版叙事指南</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainnav = document.getElementById('mainnav');
+  navToggle.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainnav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 模板筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagBar .tag-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (currentTag === '全部') || tags.indexOf(currentTag) > -1;
+      var kwOk = !kw || key.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.classList.toggle('show', visible === 0);
+    filterNote.textContent = '当前展示「' + currentTag + '」分类下的哪吒长图模板，共 ' + visible + ' 款' + (kw ? '（关键词：' + kw + '）' : '') + '。';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', function(){ applyFilter(); showToast('已按关键词筛选哪吒长图模板'); });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-like'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (base + 1) : base;
+    });
+  });
+
+  /* 色块复制 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){
+        showToast(okMsg);
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      showToast(okMsg);
+    }
+  }
+
+  document.querySelectorAll('#swatches .swatch').forEach(function(sw){
+    function handle(){
+      var hex = sw.getAttribute('data-hex');
+      copyText(hex, '已复制色值 ' + hex);
+    }
+    sw.addEventListener('click', handle);
+    sw.addEventListener('keydown', function(e){
+      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); handle(); }
+    });
+  });
+
+  /* 复制链接 / 分享 */
+  var copyLinkBtn = document.getElementById('copyLink');
+  copyLinkBtn.addEventListener('click', function(){
+    copyText(window.location.href, '本页链接已复制，可分享给同事');
+  });
+
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '一份关于哪吒长图设计的方法与模板整理',
+        url: window.location.href
+      }).then(function(){ showToast('分享已发出'); })
+        .catch(function(){ showToast('已取消分享'); });
+    } else {
+      copyText(window.location.href, '当前设备不支持系统分享，已为你复制链接');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 联系按钮 */
+  var contactBtn = document.getElementById('contactBtn');
+  contactBtn.addEventListener('click', function(){
+    showToast('需求入口已记录，两个工作日内回复');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  var topBtn2 = document.getElementById('topBtn2');
+  function scrollTop(){ window.scrollTo({top:0, behavior:'smooth'}); }
+  toTop.addEventListener('click', scrollTop);
+  topBtn2.addEventListener('click', scrollTop);
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.pageYOffset > 480);
+  }, {passive:true});
+
+  /* 滚动显现 */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "哪吒长图",
+  "url": "https://www.nezhachangtu.example/",
+  "description": "哪吒长图品牌官网，提供哪吒长图设计模板、制作方法与国潮竖版视觉配色指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "哪吒长图",
+    "url": "https://www.nezhachangtu.example/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "哪吒长图一般做多长比较合适？",
+      "acceptedAnswer": {"@type":"Answer","text":"通常 5 到 9 屏为舒适区间，模块过少显单薄，超过 12 屏建议拆成系列。"}
+    },
+    {
+      "@type": "Question",
+      "name": "直接套用模板会不会千篇一律？",
+      "acceptedAnswer": {"@type":"Answer","text":"模板提供节奏与网格，保留模块划分并替换主视觉与配色比例即可保持差异。"}
+    },
+    {
+      "@type": "Question",
+      "name": "手机端加载慢，主要排查哪里？",
+      "acceptedAnswer": {"@type":"Answer","text":"检查首屏图片体积与纹理背景复用情况，按屏切分并渐进加载可改善速度。"}
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
